@@ -1,0 +1,50 @@
+{
+  "kind": "board-file-deployment-readback",
+  "sequence": 2,
+  "note": "First deployment was erased when the operator flashed the Yahboom 2.9.0 image; that is expected, not a fault. This record covers the re-deploy afterwards.",
+  "utc": "2026-12-01T09:40:00Z",
+  "transport": "USB MTP (WPD), folder copy + read-back verification",
+  "board_firmware": {
+    "image": "CanMV_K230_YAHBOOM_micropython_local_nncase_v2.9.0.img",
+    "image_sha256": "e311149a27ab91b409c2d7be76d7a06471d62903e3241751cb4f385d93d67610",
+    "nncase_runtime_reported": "2.9.0",
+    "libs_confirmed_by_operator": ["FPIOA importable", "ybUtils present after flash"],
+    "physical_screen": "reported lit by operator; not independently verified"
+  },
+  "target_path_on_board": "/sdcard/sixpoint_app",
+  "added_entries": ["/sdcard/sixpoint_app", "/sdcard/hil_probe.py"],
+  "untouched": ["/sdcard/main.py", "/sdcard/boot.py", "/sdcard/ybUtils", "/sdcard/ybMain", "/sdcard/libs", "/sdcard/kmodel"],
+  "candidate": {
+    "file": "dist/sixpoint-candidate.zip",
+    "bytes_note": "sha256 identifies the build that includes the FPIOA buzzer adapter",
+    "sha256": "223ffcd9eec0485e46f88a49b6235fe08cd8b0035dd477989bf1b0a1bd9cc4af"
+  },
+  "verification": {
+    "files_expected": 18,
+    "files_read_back": 18,
+    "payload_files_identical": 17,
+    "model_sha256": "28a3374a4b0bce1980287494899a751492e5d6adfa20ed651d4c60128bc0708f",
+    "differences": [],
+    "verdict": "PASS"
+  },
+  "code_changes_before_this_build": [
+    "BoardConfig: pwm_pin -> pwm_channel + fpioa_pin, FPIOA routing before PWM(channel)",
+    "site.json schema: pwm_channel/pwm_hz/pwm_duty/fpioa_pin",
+    "hil_probe.short_tone(channel, fpioa_pin, freq, duty)",
+    "stubs/machine.pyi: FPIOA"
+  ],
+  "gates_after_change": {
+    "pytest": "146 passed",
+    "mypy_strict": "pass",
+    "ruff_check": "pass",
+    "ruff_format": "pass",
+    "core_branch_gate": "pass",
+    "package": "pass"
+  },
+  "not_done": [
+    "user model load/inference on 2.9 firmware: result not reported yet",
+    "no site.json: panel/touch/PWM/fresh_ms still unmeasured",
+    "no physical buzzer or touch observation",
+    "application not started on board"
+  ]
+}

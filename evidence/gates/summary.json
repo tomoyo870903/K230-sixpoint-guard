@@ -1,0 +1,88 @@
+{
+  "utc": "2026-12-03T08:44:45.992915+00:00",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "pytest": "9.2.0",
+    "coverage": "7.18.0",
+    "pytest-cov": "7.1.0",
+    "mypy": "2.4.1",
+    "ruff": "0.17.6",
+    "Pillow": "13.0.0"
+  },
+  "gates": [
+    {
+      "gate": "pytest",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "--strict-markers",
+        "--cov=sixpoint",
+        "--cov-branch",
+        "--cov-report=term-missing",
+        "--cov-report=json:coverage.json"
+      ],
+      "exit": 0,
+      "log": "pytest.log"
+    },
+    {
+      "gate": "mypy",
+      "command": [
+        "python",
+        "-m",
+        "mypy",
+        "--strict",
+        "."
+      ],
+      "exit": 0,
+      "log": "mypy.log"
+    },
+    {
+      "gate": "ruff",
+      "command": [
+        "python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit": 0,
+      "log": "ruff.log"
+    },
+    {
+      "gate": "format",
+      "command": [
+        "python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit": 0,
+      "log": "format.log"
+    },
+    {
+      "gate": "core",
+      "command": [
+        "python",
+        "-m",
+        "tools.core_gate"
+      ],
+      "exit": 0,
+      "log": "core.log"
+    },
+    {
+      "gate": "package",
+      "command": [
+        "python",
+        "-m",
+        "tools.package"
+      ],
+      "exit": 0,
+      "log": "package.log"
+    }
+  ]
+}

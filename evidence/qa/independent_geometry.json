@@ -1,0 +1,19 @@
+{
+  "stage": "independent pre-candidate geometry review; these are not inference ROIs",
+  "source_hash": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "reference_hash": "387533daa2d0c4976ab2343345102ddfd6ae9c77b36c41955acb683f8d2726a1",
+  "reference_size": [1260,708], "source_size": [1920,1080],
+  "method": "Local OpenCV: saturated red pen components on reference, compare per-ring intensity maps; SIFT outside all six reference ring neighborhoods only, BF L2 two-neighbor ratio .68; 539 candidates, RANSAC 3px, 409 inliers. Inspect local source contrast components around projected rows, not text. No OCR, string search or calibration on decoded output. H is not a crop transform for the input markers.",
+  "H_ref_to_source": [[1.21340195,0.01945771,140.492072],[-0.01047565,1.24691435,101.723667],[-0.0000271123,0.0000173037,1]],
+  "inlier_reprojection_px_median_p95_max": [1.07,2.32,2.93],
+  "excluded_reference_neighborhoods": [[120,328,295,464],[349,304,520,480],[568,55,782,206],[808,56,981,218],[984,390,1130,545],[1090,280,1234,405]],
+  "points": [
+    {"id":1,"locator":"Above left end of lower horizontal vessel, left level marker; other side of vessel from 2.","signal_x":[389,429],"signal_y":[568,581],"suffix_x":[434,452]},
+    {"id":2,"locator":"Right upper edge of same lower vessel, above second vertical marker; offset neighboring text lower left near x647, do not absorb.","signal_x":[648,695],"signal_y":[563,576],"suffix_x":[702,719]},
+    {"id":3,"locator":"Above left marker of upper horizontal vessel, isolated from mid-vessel label to right; separate small leading component.","signal_x":[973,1021],"signal_y":[247,259],"suffix_x":[1028,1046]},
+    {"id":4,"locator":"Same upper vessel, right side above its right level marker; mid-vessel label to left.","signal_x":[1215,1264],"signal_y":[247,260],"suffix_x":[1270,1288]},
+    {"id":5,"locator":"Beside lower narrow vertical vessel/gauge; enclosed text lies between neighboring vertical line x1472..1476 and gauge.","signal_x":[1482,1510],"signal_y":[679,691]},
+    {"id":6,"locator":"Under the farther-right upper vertical gauge; numeric run to left of suffix and below end of gauge.","signal_x":[1586,1615],"signal_y":[535,546],"suffix_x":[1621,1630]}
+  ],
+  "caveat": "Signal envelopes use local gray >110 only to locate high-contrast ink, not to trim margins. suffixes allowed or omitted. Frozen file separate, only after M2 review. No field distance/camera provenance."
+}

@@ -1,0 +1,19 @@
+{
+  "image": "frame_141.png",
+  "sha256": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "truth_source": "user",
+  "order": "left_to_right",
+  "distance_cm": null,
+  "annotated_reference": "six_points_reference.jpg",
+  "annotated_reference_sha256": "387533daa2d0c4976ab2343345102ddfd6ae9c77b36c41955acb683f8d2726a1",
+  "reference_use": "locations_only; user identifies circled targets from left to right",
+  "roi_coordinate_status": "reference_received_pending_mapping_to_original",
+  "points": [
+    {"id": 1, "expected_text": "-5.89", "roi": null},
+    {"id": 2, "expected_text": "-11.37", "roi": null},
+    {"id": 3, "expected_text": "-19.93", "roi": null},
+    {"id": 4, "expected_text": "-86.94", "roi": null},
+    {"id": 5, "expected_text": "3.65", "roi": null},
+    {"id": 6, "expected_text": "4.65", "roi": null}
+  ]
+}

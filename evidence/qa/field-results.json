@@ -1,0 +1,120 @@
+{
+  "scope": "independent post-inference exact string comparison; offline simulator only; no rerun, refit, tolerance or frame edits",
+  "backend": "_nncase.Simulator",
+  "backend_versions": {
+    "nncase": "2.11.0",
+    "nncase-kpu": "2.11.0",
+    "numpy": "1.26.4",
+    "Pillow": "12.3.0"
+  },
+  "source_sha256": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "model_sha256": "28a3374a4b0bce1980287494899a751492e5d6adfa20ed651d4c60128bc0708f",
+  "dictionary_sha256": "9ac85bf9e7636ec16d75200b3be3ca12fbfba5b8525938a773cc382ca8c30f33",
+  "labels_sha256": "3ee9a1ef352ee8f141ed324a96f4061fc89d85ca220e1930767d31d50914f32b",
+  "freeze_sha256": "b7c7c33d98e197b1ea8615e417c66092cae5fe8a8e4b5b2cf848aa33447bbd14",
+  "results_sha256": "5ac2e500ecdf7d4d995ac5f61c6b493e98929820ecfced218658563105125998",
+  "mapped": 6,
+  "simulator_executed": 6,
+  "counts": {
+    "unmapped": 0,
+    "not_run": 0,
+    "unreadable": 2,
+    "wrong": 4,
+    "match": 0
+  },
+  "board_executed": 0,
+  "distance_cm": null,
+  "verification": "Checked all six crop RGB hashes; CTC independently decoded from float32 tensors using original dictionary, compared to saved decoded; exact match compares parser text and original per-point expected text.",
+  "points": [
+    {
+      "point": 1,
+      "roi": [
+        385,
+        565,
+        456,
+        584
+      ],
+      "expected_text": "-5.89",
+      "decoded": "-.",
+      "text": null,
+      "status": "unreadable",
+      "reason": "invalid numeric text",
+      "output_sha256": "67ca6819ab8849db893b462b05a5b6ce80628b083ad21c69e37ff0ce1c6d776d"
+    },
+    {
+      "point": 2,
+      "roi": [
+        647,
+        561,
+        723,
+        580
+      ],
+      "expected_text": "-11.37",
+      "decoded": "1.14..31",
+      "text": null,
+      "status": "unreadable",
+      "reason": "invalid numeric text",
+      "output_sha256": "d3f4c306d94cafe2454cadd22bdc17c1d6e2af0ad1b257b63f1fc4e99bcd4897"
+    },
+    {
+      "point": 3,
+      "roi": [
+        970,
+        243,
+        1049,
+        263
+      ],
+      "expected_text": "-19.93",
+      "decoded": "-19.9301",
+      "text": "-19.9301",
+      "status": "wrong",
+      "reason": null,
+      "output_sha256": "d0fc4489ae300aed719f670fd26cf5c19798e8aaa232400cf5da9a50b2925c49"
+    },
+    {
+      "point": 4,
+      "roi": [
+        1211,
+        244,
+        1291,
+        263
+      ],
+      "expected_text": "-86.94",
+      "decoded": "3.0",
+      "text": "3.0",
+      "status": "wrong",
+      "reason": null,
+      "output_sha256": "8da36c3c44dc69f55bb2290dd59056734c9d73d9cf2e5d503bed27e4ed6c1ad4"
+    },
+    {
+      "point": 5,
+      "roi": [
+        1479,
+        675,
+        1514,
+        694
+      ],
+      "expected_text": "3.65",
+      "decoded": "3.6",
+      "text": "3.6",
+      "status": "wrong",
+      "reason": null,
+      "output_sha256": "9e93d21d330fe741524baf3a4cdd581b56785d8b571d8e556117dc047d16338a"
+    },
+    {
+      "point": 6,
+      "roi": [
+        1582,
+        531,
+        1634,
+        550
+      ],
+      "expected_text": "4.65",
+      "decoded": "4.55",
+      "text": "4.55",
+      "status": "wrong",
+      "reason": null,
+      "output_sha256": "16fa41f91dfa3d2d9e526947fd78067be1272e459579ce305acafefe8d30359c"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "profile_version": 1,
+  "bench_verified": true,
+  "panel": "ST7701",
+  "width": 640,
+  "height": 480,
+  "viewport": [0, 0, 640, 480],
+  "frame_width": 640,
+  "frame_height": 480,
+  "touch_id": 0,
+  "raw_width": 640,
+  "raw_height": 480,
+  "swap_xy": false,
+  "flip_x": false,
+  "flip_y": false,
+  "pwm_channel": 5,
+  "pwm_hz": 1000,
+  "pwm_duty": 50,
+  "fpioa_pin": 53,
+  "fresh_ms": 1000
+}

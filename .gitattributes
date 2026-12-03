@@ -1,0 +1,10 @@
+# 统一按 LF 存储，避免 Windows 上与 MicroPython 端产生换行差异
+* text=auto eol=lf
+
+# 二进制：不做行尾转换、不做文本 diff
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ppm binary
+*.kmodel binary
+*.zip binary

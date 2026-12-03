@@ -1,0 +1,23 @@
+........................................................................ [ 48%]
+........................................................................ [ 97%]
+...                                                                      [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.5-final-0 _______________
+
+Name                      Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------
+sixpoint\__init__.py          0      0      0      0   100%
+sixpoint\arbiter.py          45      0     18      0   100%
+sixpoint\board.py           179     11     40      6    92%   123->127, 130-131, 141-142, 182, 198, 205, 215, 234, 241-242
+sixpoint\contracts.py        34      0      6      0   100%
+sixpoint\controller.py       77      2     26      3    95%   73->exit, 104, 128
+sixpoint\mapping.py          68      0     22      0   100%
+sixpoint\panel.py           252     18    102     10    92%   84, 121, 139, 144, 187, 194->exit, 214, 290, 360, 374->394, 402-403, 412-413, 418-419, 426-427, 433-434
+sixpoint\recognition.py      97      3     40      3    96%   79, 152, 168
+sixpoint\session.py          57      0     20      0   100%
+sixpoint\settings.py        103      1     48      1    99%   123
+sixpoint\timing.py           75      0     36      0   100%
+---------------------------------------------------------------------
+TOTAL                       987     35    358     23    96%
+Coverage JSON written to file coverage.json
+147 passed in 1.18s

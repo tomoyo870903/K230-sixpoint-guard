@@ -1,0 +1,64 @@
+Independent QA host run (non-HIL); no coverage files written
+python --version -> Python 3.14.5
+pytest --version -> pytest 9.2.0
+mypy --version -> mypy 2.4.1 (compiled: yes)
+ruff --version -> ruff 0.17.6
+.venv/Scripts/python -m pytest -q --strict-markers tests
+F....................................................................... [ 51%]
+....................................................................     [100%]
+================================== FAILURES ===================================
+__________ test_package_is_reproducible_and_only_locked_assets_ship ___________
+
+    def test_package_is_reproducible_and_only_locked_assets_ship() -> None:
+>       first = package.build()
+                ^^^^^^^^^^^^^^^
+
+tests\test_delivery.py:12: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\package.py:75: in build
+    files[name] = (ROOT / name).read_bytes()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:777: in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('D:/dsh for work/k230-sixpoint/DEPLOY.md'), mode = 'rb'
+buffering = 0, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'D:\\dsh for work\\k230-sixpoint\\DEPLOY.md'
+
+C:\Users\Admin\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:771: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED tests/test_delivery.py::test_package_is_reproducible_and_only_locked_assets_ship
+1 failed, 139 passed in 0.78s
+exit=1
+---
+.venv/Scripts/python -m pytest -q --strict-markers tests
+........................................................................ [ 49%]
+........................................................................ [ 98%]
+..                                                                       [100%]
+146 passed in 0.40s
+exit=0
+---
+.venv/Scripts/python -m mypy --strict tests/test_qa.py
+Success: no issues found in 1 source file
+exit=0
+---
+.venv/Scripts/python -m ruff check tests/test_qa.py
+All checks passed!
+exit=0
+---
+.venv/Scripts/python -m ruff format --check tests/test_qa.py
+1 file already formatted
+exit=0

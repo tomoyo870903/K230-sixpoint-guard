@@ -1,0 +1,19 @@
+from typing import overload
+
+class Array:
+    shape: tuple[int, ...]
+    dtype: int
+    @overload
+    def __getitem__(self, i: tuple[int, int, int]) -> int: ...
+    @overload
+    def __getitem__(self, i: slice | tuple[slice, slice, slice]) -> Array: ...
+    def __setitem__(self, i: tuple[slice, slice, slice], value: Array) -> None: ...
+    def reshape(self, shape: tuple[int, ...]) -> Array: ...
+
+class NumpyModule:
+    ndarray: type[Array]
+    uint8: int
+    def zeros(self, n: int, dtype: int) -> Array: ...
+
+class RuntimeModule:
+    def version(self) -> str: ...

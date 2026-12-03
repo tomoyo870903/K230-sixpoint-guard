@@ -1,0 +1,35 @@
+﻿{
+    "source":  "../_model_inspect_train",
+    "files":  [
+                  {
+                      "path":  "mp_deployment_source/deploy_config.json",
+                      "size":  483,
+                      "sha256":  "876be5a506f023585e875e374cf919d3153143c3a428eba0082f6675a1c1e0d4",
+                      "deploy":  true
+                  },
+                  {
+                      "path":  "mp_deployment_source/best_OCR_RLNet_can2_5.0s_20261124194845.kmodel",
+                      "size":  711504,
+                      "sha256":  "28a3374a4b0bce1980287494899a751492e5d6adfa20ed651d4c60128bc0708f",
+                      "deploy":  true
+                  },
+                  {
+                      "path":  "mp_deployment_source/dict.txt",
+                      "size":  27,
+                      "sha256":  "9ac85bf9e7636ec16d75200b3be3ca12fbfba5b8525938a773cc382ca8c30f33",
+                      "deploy":  true
+                  },
+                  {
+                      "path":  "ocrrec_image.py",
+                      "size":  2875,
+                      "sha256":  "9352d2c9bf2ff996737f1d1e0e9c36e75d82143f09d57339328a80b087f3d2ad",
+                      "deploy":  false
+                  },
+                  {
+                      "path":  "ocr_video.py",
+                      "size":  5299,
+                      "sha256":  "1438bc98c52cb8042b9109909ba5e539b6dc78a823dcdb5af0cad87eeaa5a65d",
+                      "deploy":  false
+                  }
+              ]
+}

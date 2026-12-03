@@ -1,0 +1,85 @@
+{
+  "schema": "qa.field-roi.v1",
+  "source": "fixtures/field/frame_141.png",
+  "source_sha256": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "source_size": [
+    1920,
+    1080
+  ],
+  "reference_sha256": "387533daa2d0c4976ab2343345102ddfd6ae9c77b36c41955acb683f8d2726a1",
+  "candidate_path": "field/frame_141.map.json",
+  "candidate_sha256": "0aa7026a0920ca43838b66549b2fbb0916b16f7f6e51b136b6f875db85e1d136",
+  "overlay_sha256": "21b939a669347033062545d66a8c88d3e2b42e87b83ebb2d7c91fb48ad36bd7f",
+  "qa_geometry_sha256": "4116d81c07cb2111189b92f08c2500e8ebc23ad60f2e39140cceb1bc5a6dedce",
+  "coordinate_convention": "source pixels [x0,y0,x1,y1), origin top left",
+  "status": "frozen",
+  "scope": "original source pixels only; offline OCR permitted, not HIL and not a deployment setting",
+  "points": [
+    {
+      "point": 1,
+      "roi": [
+        385,
+        565,
+        456,
+        584
+      ],
+      "review_status": "frozen",
+      "basis": "Above left end of lower horizontal vessel, left level marker; other side of vessel from 2."
+    },
+    {
+      "point": 2,
+      "roi": [
+        647,
+        561,
+        723,
+        580
+      ],
+      "review_status": "frozen",
+      "basis": "Right upper edge of same lower vessel, above second vertical marker; offset neighboring text lower left near x647, do not absorb."
+    },
+    {
+      "point": 3,
+      "roi": [
+        970,
+        243,
+        1049,
+        263
+      ],
+      "review_status": "frozen",
+      "basis": "Above left marker of upper horizontal vessel, isolated from mid-vessel label to right; separate small leading component."
+    },
+    {
+      "point": 4,
+      "roi": [
+        1211,
+        244,
+        1291,
+        263
+      ],
+      "review_status": "frozen",
+      "basis": "Same upper vessel, right side above its right level marker; mid-vessel label to left."
+    },
+    {
+      "point": 5,
+      "roi": [
+        1479,
+        675,
+        1514,
+        694
+      ],
+      "review_status": "frozen",
+      "basis": "Beside lower narrow vertical vessel/gauge; enclosed text lies between neighboring vertical line x1472..1476 and gauge."
+    },
+    {
+      "point": 6,
+      "roi": [
+        1582,
+        531,
+        1634,
+        550
+      ],
+      "review_status": "frozen",
+      "basis": "Under the farther-right upper vertical gauge; numeric run to left of suffix and below end of gauge."
+    }
+  ]
+}

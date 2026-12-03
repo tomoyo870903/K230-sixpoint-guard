@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------- Python / 缓存
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ------------------------------------------------------------ 生成物（可复现）
+# 重新生成：
+#   python -m tools.accept      # 测试 / 类型 / lint / 覆盖率 / 核心分支门禁 / 打包
+#   python -m tools.package     # 板端离线候选包
+#   python -m tools.source_bundle  # 开发与复验包
+dist/
+coverage.json
+
+# ------------------------------------------------------------------ 本地大文件
+# 板上抓取的原始 PPM（900KB），分析用的 PNG 已保留在 evidence/bringup/
+evidence/bringup/frame.ppm
+
+# -------------------------------------------------- 现场照片与其派生图（不入库）
+# 含拍摄者屏幕内容与现场环境；哈希记录仍保留在 evidence/qa/ 与 field/*.map.json。
+# 相关测试在文件缺失时自动跳过（见 tests/test_qa.py、tests/test_delivery.py）。
+fixtures/field/*.png
+fixtures/field/*.jpg
+fixtures/field/*.jpeg
+field/*.png
+evidence/bringup/*.png
+
+# ---------------------------------------------------------------- 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

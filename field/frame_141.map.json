@@ -1,0 +1,189 @@
+{
+  "source": "frame_141.png",
+  "source_sha256": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "reference": "six_points_reference.jpg",
+  "reference_sha256": "387533daa2d0c4976ab2343345102ddfd6ae9c77b36c41955acb683f8d2726a1",
+  "source_size": [
+    1920,
+    1080
+  ],
+  "reference_size": [
+    1260,
+    708
+  ],
+  "coordinate_convention": "source pixels [x0,y0,x1,y1), origin top left",
+  "purpose": "Derived QA candidates only; no OCR/no truth lookup; not product configuration",
+  "registration": {
+    "method": "OpenCV 5.1.0 SIFT; mask all six annotation neighborhoods on reference, L2 ratio <0.70, RANSAC homography 3 px. Examine fixed graphic/label neighbors and original row pixel margins; do not transfer circle bounds.",
+    "reference_exclusion_boxes": [
+      [
+        120,
+        332,
+        291,
+        459
+      ],
+      [
+        350,
+        306,
+        516,
+        478
+      ],
+      [
+        571,
+        64,
+        780,
+        190
+      ],
+      [
+        808,
+        57,
+        985,
+        211
+      ],
+      [
+        987,
+        390,
+        1120,
+        539
+      ],
+      [
+        1092,
+        285,
+        1228,
+        401
+      ]
+    ],
+    "pairs": 585,
+    "inliers": 418,
+    "median_residual_px": 1.03,
+    "p95_residual_px": 2.28,
+    "H_ref_to_source": [
+      [
+        1.21963357,
+        0.02165248,
+        137.94872186
+      ],
+      [
+        -0.00876953,
+        1.25148515,
+        100.23195712
+      ],
+      [
+        -2.452795e-05,
+        1.904148e-05,
+        1
+      ]
+    ],
+    "projected_reference_corners": [
+      [
+        138,
+        100
+      ],
+      [
+        1728,
+        92
+      ],
+      [
+        1720,
+        993
+      ],
+      [
+        151,
+        973
+      ]
+    ],
+    "conclusion": "Reference covers only an interior quadrilateral of original; scale, translation and perspective differ."
+  },
+  "points": [
+    {
+      "point": 1,
+      "roi": [
+        385,
+        565,
+        456,
+        584
+      ],
+      "reference_anchor": [
+        220,
+        380
+      ],
+      "basis": "Green row above the left colored gauge on the lower horizontal white vessel; separate from valve and pipe below-left.",
+      "review_status": "pending_independent_QA"
+    },
+    {
+      "point": 2,
+      "roi": [
+        647,
+        561,
+        723,
+        580
+      ],
+      "reference_anchor": [
+        431,
+        374
+      ],
+      "basis": "Green row above the right gauge of the same vessel, immediately right of two stacked pale-blue label rows; omit label at x<=646.",
+      "review_status": "pending_independent_QA"
+    },
+    {
+      "point": 3,
+      "roi": [
+        970,
+        243,
+        1049,
+        263
+      ],
+      "reference_anchor": [
+        700,
+        123
+      ],
+      "basis": "Green row above the left red/green gauge on the upper white vessel, right of narrow red bracket and left of center caption.",
+      "review_status": "pending_independent_QA"
+    },
+    {
+      "point": 4,
+      "roi": [
+        1211,
+        244,
+        1291,
+        263
+      ],
+      "reference_anchor": [
+        890,
+        123
+      ],
+      "basis": "Row above opposite/right gauge of upper white vessel, right of center caption, above the curved vessel end.",
+      "review_status": "pending_independent_QA"
+    },
+    {
+      "point": 5,
+      "roi": [
+        1479,
+        675,
+        1514,
+        694
+      ],
+      "reference_anchor": [
+        1082,
+        464
+      ],
+      "basis": "Short green row in narrow gap between thin vertical pipe at left and white tank/green gauge at right; second pale caption and valve to its left.",
+      "review_status": "pending_independent_QA"
+    },
+    {
+      "point": 6,
+      "roi": [
+        1582,
+        531,
+        1634,
+        550
+      ],
+      "reference_anchor": [
+        1161,
+        351
+      ],
+      "basis": "Lower row directly below detached upright level bar at far right, right of pipe elbow; exclude upper row beside bar.",
+      "review_status": "pending_independent_QA"
+    }
+  ]
+}

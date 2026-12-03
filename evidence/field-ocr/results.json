@@ -1,0 +1,157 @@
+{
+  "environment": "Windows-10-10.0.26300-SP0",
+  "python": "3.10.22 (main, Oct  9 2026, 15:18:58) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "nncase": "2.11.0",
+    "nncase-kpu": "2.11.0",
+    "numpy": "1.26.4",
+    "Pillow": "12.3.0"
+  },
+  "backend": "_nncase.Simulator",
+  "input_layout": "RGB NCHW uint8; Pillow bilinear upper-left letterbox; no external normalization",
+  "model_sha256": "28a3374a4b0bce1980287494899a751492e5d6adfa20ed651d4c60128bc0708f",
+  "dictionary_sha256": "9ac85bf9e7636ec16d75200b3be3ca12fbfba5b8525938a773cc382ca8c30f33",
+  "config_sha256": "876be5a506f023585e875e374cf919d3153143c3a428eba0082f6675a1c1e0d4",
+  "source_sha256": "ec3117cc02adea6ae2c7abb8da3ee7aa5f4c86023a7dacc43c67c682decb3f79",
+  "freeze_sha256": "b7c7c33d98e197b1ea8615e417c66092cae5fe8a8e4b5b2cf848aa33447bbd14",
+  "points": [
+    {
+      "point": 1,
+      "roi": [
+        385,
+        565,
+        456,
+        584
+      ],
+      "status": "unreadable",
+      "crop_rgb_sha256": "5f374753d1580f444bfb52dbfa9801ebe16f6c03c8a58840338f602c922dcedd",
+      "input_sha256": "c8c6062f426fc2198bc4a45b32936856b360370978d4f514df69d45615df460d",
+      "output": "point-1.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "67ca6819ab8849db893b462b05a5b6ce80628b083ad21c69e37ff0ce1c6d776d",
+      "decoded": "-.",
+      "text": null,
+      "reason": "invalid numeric text"
+    },
+    {
+      "point": 2,
+      "roi": [
+        647,
+        561,
+        723,
+        580
+      ],
+      "status": "unreadable",
+      "crop_rgb_sha256": "3677e41a5883cfb6f0809b45dda5a6e8f8baf9ac0a267440182ae43a09992a07",
+      "input_sha256": "0976f2d50a35d9458aaf0de63d0bc707063f69700c4f84afb48ef48fde458d6b",
+      "output": "point-2.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "d3f4c306d94cafe2454cadd22bdc17c1d6e2af0ad1b257b63f1fc4e99bcd4897",
+      "decoded": "1.14..31",
+      "text": null,
+      "reason": "invalid numeric text"
+    },
+    {
+      "point": 3,
+      "roi": [
+        970,
+        243,
+        1049,
+        263
+      ],
+      "status": "decoded",
+      "crop_rgb_sha256": "dda3ec5753fc759866ac03d56f7e09d2b339f118e7814cf19b91a602a0dbecf9",
+      "input_sha256": "ae5bce86d00f2a6559f7894cc7a8130ca43a336dfc176c38d7bec8900a543b12",
+      "output": "point-3.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "d0fc4489ae300aed719f670fd26cf5c19798e8aaa232400cf5da9a50b2925c49",
+      "decoded": "-19.9301",
+      "text": "-19.9301",
+      "reason": null
+    },
+    {
+      "point": 4,
+      "roi": [
+        1211,
+        244,
+        1291,
+        263
+      ],
+      "status": "decoded",
+      "crop_rgb_sha256": "20f549fe6ae6ab716b61698e10d78c13c328e6b96a4505b0636f444e2ca5a062",
+      "input_sha256": "a08074b98d84d02e34bd2160cb67b0e7ed9f8fb5d2d616bff39b780fe7f1893f",
+      "output": "point-4.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "8da36c3c44dc69f55bb2290dd59056734c9d73d9cf2e5d503bed27e4ed6c1ad4",
+      "decoded": "3.0",
+      "text": "3.0",
+      "reason": null
+    },
+    {
+      "point": 5,
+      "roi": [
+        1479,
+        675,
+        1514,
+        694
+      ],
+      "status": "decoded",
+      "crop_rgb_sha256": "74a73ada2b9264c4aeabdae9b16f9363c2a856d1907cd32e5a5039d57d921b27",
+      "input_sha256": "586bed33c0f2e4b9833ce828a08e004f2f71d1854e6e4c1d05fa4784f428c6cf",
+      "output": "point-5.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "9e93d21d330fe741524baf3a4cdd581b56785d8b571d8e556117dc047d16338a",
+      "decoded": "3.6",
+      "text": "3.6",
+      "reason": null
+    },
+    {
+      "point": 6,
+      "roi": [
+        1582,
+        531,
+        1634,
+        550
+      ],
+      "status": "decoded",
+      "crop_rgb_sha256": "95d75a56d306292fa7ad9acaa0b5f5355e2cd2f1a5d3a6b8e212b0b479abd7ab",
+      "input_sha256": "8a9c50cfac364c49acf58c5b37ffccc8ff1db1b056441e43b2a18dfd08c8afaa",
+      "output": "point-6.tensor.bin",
+      "output_dtype": "float32",
+      "output_shape": [
+        104,
+        1,
+        13
+      ],
+      "output_sha256": "16fa41f91dfa3d2d9e526947fd78067be1272e459579ce305acafefe8d30359c",
+      "decoded": "4.55",
+      "text": "4.55",
+      "reason": null
+    }
+  ]
+}

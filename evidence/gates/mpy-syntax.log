@@ -1,0 +1,13 @@
+﻿Host syntax check only: uvx --from mpy-cross==1.21.0 mpy-cross -o TEMP/name.mpy <source>
+launch.py exit=0 
+arbiter.py exit=0 
+board.py exit=0 
+contracts.py exit=0 
+controller.py exit=0 
+mapping.py exit=0 
+panel.py exit=0 
+recognition.py exit=0 
+session.py exit=0 
+settings.py exit=0 
+timing.py exit=0 
+__init__.py exit=0 

@@ -1,0 +1,37 @@
+{
+  "kind": "board-file-deployment-readback",
+  "utc": "2026-12-01T08:34:19Z",
+  "transport": "USB MTP (WPD), read-back only; no serial commands sent",
+  "device": {
+    "instance_id": "USB\\VID_1209&PID_ABD1&MI_02\\6&2DD6DB8B&0&0002",
+    "friendly_name": "CanMV",
+    "serial_port_present": "COM7 (held by a host process; open denied during this check)"
+  },
+  "target_path_on_board": "/sdcard/sixpoint-candidate/sixpoint_app",
+  "expected_canonical_path": "/sdcard/sixpoint_app",
+  "note_on_path": "Files were placed by the operator under /sdcard/sixpoint-candidate/. Not relocated, not duplicated. sixpoint.board.launch(root) accepts an explicit root, so this location is usable.",
+  "candidate": {
+    "file": "dist/sixpoint-candidate.zip",
+    "bytes": 455346,
+    "sha256": "3d01cdab45a213cf32c723fd12ad83190f67425a935059d51d764c90d12a2348"
+  },
+  "verification": {
+    "files_expected": 18,
+    "files_read_back": 18,
+    "payload_files_identical": 17,
+    "model_sha256": "28a3374a4b0bce1980287494899a751492e5d6adfa20ed651d4c60128bc0708f",
+    "board_sha256sums_self_consistent": true,
+    "differences": [],
+    "verdict": "PASS"
+  },
+  "not_done": [
+    "application not started on board",
+    "no site.json written: panel/touch/PWM/fresh_ms values are not yet measured",
+    "no reboot, no autostart, /sdcard/main.py untouched and still absent",
+    "no physical observation of LCD, touch or buzzer"
+  ],
+  "operator_notes": [
+    "/sdcard/sixpoint-development/ holds the development kit, which contains fixtures/field truth labels and evidence. It is NOT part of the deploy package and should be removed from the product card after bench work.",
+    "/sdcard/hil_probe.py is at the card root and is a test-only diagnostic."
+  ]
+}

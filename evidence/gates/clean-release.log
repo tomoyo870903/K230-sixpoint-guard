@@ -1,0 +1,1 @@
+﻿Clean extraction of host kit; separate CPython 3.14 venv; uv pip sync requirements-lock.txt; python -m tools.accept exit 0. Candidate SHA256 equals primary build: 3D01CDAB45A213CF32C723FD12AD83190F67425A935059D51D764C90D12A2348

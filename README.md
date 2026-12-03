@@ -2,7 +2,7 @@
 
 # 这个应用是做什么的？
 现在的许多工控软件都面临功能失效，功能缺失，并且迟迟等不来维护的情况。有的时候一个简单的锅炉水位温度监测功能也会失效，只能人工监督。时间长久后往往昏昏欲睡，对工作失去热情，整个人麻木不堪。还有可能失去对设备的监督，酿成重大事故。
-基于K230的OCR检测模型，结合K230的视觉开发模块，可以实现辅助报警功能。框选监测对象，让视觉大模型监督数值，并在数值超过警戒值之后自动通过蜂鸣器等外接设备自动报警。解放人的精力与时间。
+基于K230的OCR检测模型，结合K230的视觉开发模块，可以实现辅助报警功能。框选监测对象，最多实现6点同时监测，让视觉大模型监督数值，并在数值超过警戒值之后自动通过蜂鸣器等外接设备自动报警。解放人的精力与时间。（项目自带小模型，效果有限，条件允许请尽量使用自己训练的模型，支持yolo5部署）
 
 # 为何选择K230视觉开发模块？
 1，成本低廉：K230是基于RISC-V架构处理器的全链路国产开发板，价格是同性能的ARM架构开发板价格的1/10。（对比openmv4）
@@ -58,3 +58,7 @@ key OK
 ## 板端约束
 
 [板级装配](sixpoint/board.py)只运行真实适配器，不会回退到仿真。控制循环与采集/推理线程分开，邮箱只传当前轮观测，持有图像直至 ROI 推理结束；显示使用独立视频预览层。每点故障和阈值按采集时刻而非固定帧数。清晰合法的替代数字无法识别来源，看清数字不等于来源可信。请以 [时序说明](docs/m5.md)、[OCR 验证说明](docs/m4.md) 与 [HIL 步骤](docs/hil.md) 的验证边界为准。
+
+
+## 4. 免责声明
+Six-point screen-reading alarm on CanMV K230 (MicroPython): six manual ROIs, twelve limits, per-point independent timing for over-limit / unreadable / stale readings. 147 host tests, mypy --strict, 96% branch coverage, deterministic offline packaging. Recognition reliability is NOT signed off — development candidate only.

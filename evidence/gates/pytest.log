@@ -20,4 +20,4 @@ sixpoint\timing.py           75      0     36      0   100%
 ---------------------------------------------------------------------
 TOTAL                       987     35    358     23    96%
 Coverage JSON written to file coverage.json
-147 passed in 1.18s
+147 passed in 0.66s
